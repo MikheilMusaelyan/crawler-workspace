@@ -1,0 +1,4 @@
+
+# ignore backup nested git directories
+crawler/.git.bak/
+crawler/crawler/.git.bak/
